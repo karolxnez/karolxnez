@@ -4,6 +4,7 @@ Estudante de **Logística na FATEC São José dos Campos**, com interesse em **a
 
 - 📍 São José dos Campos, SP
 - 📫 [LinkedIn](https://www.linkedin.com/in/karolyne-nobre-6897601bb/)
+- 📂 Portfólio completo, com detalhes de cada projeto: **[Projetos-FATEC](https://github.com/karolxnez/Projetos-FATEC)**
 
 ---
 
@@ -24,6 +25,8 @@ Ferramenta de BI para analisar a sinistralidade no trânsito brasileiro, com foc
 **Stack:** Python · Pandas · R · Google Colab · Power BI · DAX · GitHub
 
 **Minha experiência:** neste projeto trabalhei com um parceiro real e com bases públicas grandes de segurança viária. Contribuí com a documentação do projeto, mantendo o README, os documentos e o registro de entregas de cada sprint, e acompanhei o tratamento dos dados e a construção dos indicadores no Power BI. O maior desafio foi entender o problema do parceiro, tratar a base de dados e transformá-los em indicadores que fizessem sentido. O projeto ampliou a minha visão sobre como os dados podem apoiar políticas de segurança no transporte.
+
+🏆 **Resultado:** por meio da FATEC e deste projeto, consegui entrar no **Observatório Nacional de Segurança Viária (ONSV)**.
 
 ---
 
